@@ -137,7 +137,7 @@ nav {
 .info-banner {
   background-color: rgb(244, 244, 244); 
   margin-top: 25px;
-  margin-bottom: 50px; 
+  margin-bottom: 0; 
 }
 
 .info-container {
@@ -213,4 +213,16 @@ nav {
     font-style: italic;
 }
 
-
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+footer h6 {
+    color: rgb(62, 68, 81);
+    font-family: "Wix Madefor Display", sans-serif;
+    font-weight: normal;
+    margin-bottom: 1rem;
+    margin: 10px auto;
+    
+}
