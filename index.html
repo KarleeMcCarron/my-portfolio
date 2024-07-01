@@ -17,6 +17,12 @@
       href="https://fonts.googleapis.com/css2?family=Marcellus&family=Wix+Madefor+Display:wght@400..800&display=swap"
       rel="stylesheet"
     />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
     <header>
@@ -27,12 +33,14 @@
       <nav>
         <div class="header-nav-container">
           <div class="header-title">
-            <h1>Bright Corner</h1>
-            <h2>Gift Shop</h2>
+            <a href="/home"
+              ><h1>Bright Corner</h1>
+              <h2>Gift Shop</h2>
+            </a>
           </div>
           <ul class="nav-links">
-            <li><a href="/home">Home</a></li>
             <li><a href="/shop">Shop</a></li>
+            <li><a href="/delivery">Delivery</a></li>
             <li><a href="/search">Search</a></li>
             <li><a href="/cart">Cart</a></li>
           </ul>
@@ -40,18 +48,21 @@
       </nav>
       <!-- <div class="bottom-border"></div> -->
     </header>
-    <main>
+    <main class="main-content">
       <div class="header-img-container">
         <picture class="hero-img">
           <img src="images/tamara-malaniy-nxMg58QdBd4-unsplash.jpg" alt="" />
         </picture>
       </div>
       <div class="content-block">
-        <p>
-          Bright Corner Gift Shop at Regions Hospital has a large collection
+        <div class="left-border-line">
+          <p>
+            Bright Corner Gift Shop at Regions Hospital has a large collection
             of unique gifts, toys, snacks, balloons, floral arrangements,
             personal care items, and seasonal gifts.
-        </p>
+          </p>
+          <p id="proceeds">All proceeds go to the Uncompensated Care Fund.</p>
+        </div>
       </div>
       <section class="info-banner">
         <div class="info-container">
@@ -67,7 +78,7 @@
             </p>
             <p>
               <em
-                >*Please note that flowers and plants cannot be delivered to the
+                >Please note that flowers and plants cannot be delivered to the
                 Burn Unit and ICU units.</em
               >
             </p>
@@ -78,20 +89,22 @@
               Give us a call at <b>651-254-3325</b> to place an order for
               delivery.
             </p>
+            <p id="delivery-guidelines">
+              All online and phone orders placed before 1:30pm will be delivered
+              same day. All other orders will be delivered on the following
+              business day.
+            </p>
           </div>
           <div class="location-hours">
             <h3>Location & Hours</h3>
+            <p>640 Jackson Street, St. Paul, MN 55101</p>
             <p>
               We are located inside Regions Hospital on the second floor above
               the Main Entrance.
             </p>
-            <p>640 Jackson St.</p>
-            <p>St. Paul, Minnesota 55101</p>
-            <div id="store-hours">
-              <h5>Hours:</h5>
-              <p>Monday - Friday: 9:00am - 3:00pm</p>
-              <p>Saturday & Sunday: Closed</p>
-            </div>
+            <h5>Store Hours:</h5>
+            <p>Monday - Friday: 9:00am - 3:00pm</p>
+            <p>Saturday & Sunday: Closed</p>
           </div>
         </div>
       </section>
