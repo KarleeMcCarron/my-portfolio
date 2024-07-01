@@ -90,20 +90,49 @@ nav {
     text-decoration: underline;
 }
 
+
 /*hero image*/
 
 .hero-img img {
-    border-bottom-right-radius: 100px;
+    border-bottom-right-radius: 150px;
     width: 100%;
     height: 400px;
     object-fit: cover;
 }
 
+/*Description Block*/
+
+.content-block {
+    padding: 2rem;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.content-block p {
+    color:rgb(24, 24, 24);
+    border-left: 2px solid rgb(213, 213, 213);
+    border-right: 2px solid rgb(213, 213, 213);
+    text-align: center;
+    max-width: 75%;
+    font-family: "Wix Madefor Display", system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 1.4rem;
+    padding-left: 20px;
+    padding-right: 20px;
+}
 /*info banner*/
+.info-banner {
+  background-color: rgb(244, 244, 244); 
+  margin-top: 25px;
+  margin-bottom: 25px; 
+}
+
 .info-container {
     /* border: 2px solid red; */
     display: flex;
     justify-content: center;
+    justify-content: space-evenly;
     align-items: center;
     flex-wrap: wrap;
     max-width: 85%;
@@ -111,36 +140,43 @@ nav {
 }
 
 .info-container div:nth-child(1) {
+    background-color: white;
     border-radius: 20px;
     box-shadow: rgba(0, 0, 0, 0.18) 0px 2px 6px 0px;
     width: 250px;
     height: 300px;
-    margin-left: 50px;
-    margin-top: 25px; 
+    margin-top: 25px;
+    margin-bottom: 25px; 
     color: rgb(62, 68, 81) 
 }
 
 .info-container div:nth-child(2) {
+    background-color: white;
     border-radius: 20px;
     box-shadow: rgba(0, 0, 0, 0.18) 0px 2px 6px 0px;
     width: 250px;
     height: 300px;
     margin-left: 50px;
     margin-top: 25px; 
+    margin-bottom: 25px; 
     color: rgb(62, 68, 81) 
 }
 
 .info-container div:nth-child(3) {
+    background-color: white;
     border-radius: 20px;
     box-shadow: rgba(0, 0, 0, 0.18) 0px 2px 6px 0px;
     width: 250px;
     height: 300px;
     margin-left: 50px;
     margin-top: 25px; 
+    margin-bottom: 25px; 
+    margin-bottom: 25px; 
     color: rgb(62, 68, 81) 
 }
 
 .info-container div:nth-child(4) {
+    background-color: white;
     border-radius: 20px;
     box-shadow: rgba(0, 0, 0, 0.18) 0px 2px 6px 0px;
     width: 250px;
@@ -159,7 +195,7 @@ nav {
 }
 
 .info-container div h3 {
-    padding-top: 1rem;
+    padding-top: 1.5rem;
     padding-bottom: 2rem;
 }
 
