@@ -23,11 +23,14 @@
       href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
       rel="stylesheet"
     />
+    <link rel="shop page" href="shop.html" />
   </head>
   <body>
     <header>
       <div class="regions-logo">
-        <img src="images/rh-1h-rgb.png" alt="Regions Hospital Logo" />
+        <a href="https://www.healthpartners.com/care/hospitals/regions/"
+          ><img src="images/rh-1h-rgb.png" alt="Regions Hospital Logo"
+        /></a>
       </div>
       <!-- <div class="top-border"></div> -->
       <nav>
@@ -39,8 +42,8 @@
             </a>
           </div>
           <ul class="nav-links">
-            <li><a href="/shop">Shop</a></li>
-            <li><a href="/delivery">Delivery</a></li>
+            <li><a href="/About">About Us</a></li>
+            <li><a href="/shop.html">Shop</a></li>
             <li><a href="/search">Search</a></li>
             <li><a href="/cart">Cart</a></li>
           </ul>
@@ -59,67 +62,87 @@
           <div class="left-border-line">
             <p>
               Bright Corner Gift Shop at Regions Hospital has a large collection
-              of unique gifts, toys, snacks, balloons, floral arrangements,
-              personal care items, and seasonal goods to send a cheerful gift to
+              of unique gifts, flower arrangements, balloons, toys, snacks,
+              personal care items, and seasonal merchandise to send a cheerful gift to
               patients and families.
             </p>
-            <p id="proceeds">All proceeds go to the Uncompensated Care Fund.</p>
           </div>
         </div>
       </section>
+
       <section class="popular-products-block">
-        <h3>Popular Picks</h3>
-        <div class="popular-products-container">
-          <div class="product-1">
-            <a href="/shop">
-              <img
-                src="C:\Users\mccar\Desktop\gift-shop\images\floral-arrange.jpg"
-                alt="Flower Arrangement"
-              />
-              <p class="product-name">Flower Arrangement</p>
-              <p>$34.99</p>
+        <h3 class="popular-products-header">Popular Picks</h3>
+        <div class="popular-products-wrapper">
+          <div class="popular-product-stacked-cell">
+            <a class="popular-product=link" href="/shop">
+              <div class="popular-product">
+                <img
+                  src="C:\Users\mccar\Desktop\gift-shop\images\floral-arrange.jpg"
+                  alt="Flower Arrangement"
+                />
+                <div class="popular-products-copy">
+                  <h3 class="product-header">Flower Arrangement</h3>
+                  <p class="price">$34.99</p>
+                </div>
+              </div>
             </a>
           </div>
-          <div class="product-2">
-            <a href="/shop">
-              <img
-                src="C://Users/mccar/Desktop/gift-shop/images/candy-bars.jpg"
-                alt="Assortment of Candy Bars"
-              />
-              <p class="product-name">5 Assorted Chocolate Bars</p>
-              <p>$9.99</p>
+          <div class="popular-product-stacked-cell">
+            <a class="popular-product=link" href="/shop">
+              <div class="popular-product">
+                <img
+                  src="C:\Users\mccar\Desktop\gift-shop\images\bears.jpg"
+                  alt="Two stuffed bears with angel wings."
+                />
+                <div class="popular-products-copy">
+                  <h3 class="product-header">Teddy Bear</h3>
+                  <p class="price">$15.99</p>
+                </div>
+              </div>
             </a>
           </div>
-          <div class="product-3">
-            <a href="/shop">
-              <img
-                src="C://Users/mccar/Desktop/gift-shop/images/get-well-balloon.jpg"
-                alt="Get Well Soon Ballon"
-              />
-              <p class="product-name">Get Well Soon Balloon</p>
-              <p>$5.95</p>
+          <div class="popular-product-stacked-cell">
+            <a class="popular-product=link" href="/shop">
+              <div class="popular-product">
+                <img
+                  src="C:/Users/mccar/Desktop/gift-shop/images/candy-bars.jpg"
+                  alt="Assortment of chocolate candy bars."
+                />
+                <div class="popular-products-copy">
+                  <h3 class="product-header">5 Assorted Chocolate Bars</h3>
+                  <p class="price">$9.95</p>
+                </div>
+              </div>
             </a>
           </div>
-          <div class="product-4">
-            <a href="/shop">
-              <img
-                src="C://Users/mccar/Desktop/gift-shop/images/bears.jpg"
-                alt="Two Teddy Bears with angel wings; one with blue wings, the second with pink wings."
-              />
-              <p class="product-name">Angel Bear</p>
-              <p>$15.99</p>
+          <div class="popular-product-stacked-cell">
+            <a class="popular-product=link" href="/shop">
+              <div class="popular-product">
+                <img
+                  src="C:\Users\mccar\Desktop\gift-shop\images\get-well-balloon.jpg"
+                  alt="Bright colored get well soon balloon."
+                />
+                <div class="popular-products-copy">
+                  <h3 class="product-header">Get Well Soon Balloon</h3>
+                  <p class="price">$5.95</p>
+                </div>
+              </div>
             </a>
           </div>
         </div>
+        <div class="btn-shop">
+          <button><a href="">Shop Gifts!</a></button>
+        </div>
       </section>
+
       <section class="seasonal">
         <div class="seasonal-banner">
           <h3 id="seasonal-header">Seasonal Gifts</h3>
           <div class="seasonal-content">
             <p>
-              Happy Holidays! Stop by the gift shop to explore our new Holiday
-              merchandise of the season and send a cheerful gift to a patient or
-              loved one. See you soon!
+              Happy Holidays! Stop by the gift shop to explore our new
+              <a href=""><b>Holiday merchandise</b></a> and send a cheerful gift
+              to a patient or loved one. See you soon!
             </p>
             <img
               src="C://Users/mccar/Desktop/gift-shop/images/christmas-decor.jpg"
@@ -137,7 +160,7 @@
           <div class="delivery">
             <h3>Delivery</h3>
             <p>
-              Bright Corner Gift Shop delivers to Regions Hospital, Gillette
+              Bright Corner Gift Shop offers <b>free delivery</b> to Regions Hospital, Gillette
               Children's Hospital, and Capitol View Transitional Care.
             </p>
             <p>
@@ -147,29 +170,40 @@
               >
             </p>
             <p id="order-online"><a href="/shop">Order Online</a></p>
-          </div>
-          <div class="call">
-            <h3>Call Us</h3>
-            <p>
-              Give us a call at <b>651-254-3325</b> to place an order for
-              delivery.
-            </p>
             <p id="delivery-guidelines">
               All online and phone orders placed before 1:30pm will be delivered
               same day. All other orders will be delivered on the following
               business day.
             </p>
           </div>
+          <div class="call">
+            <h3>Contact Us</h3>
+            <p>
+              Give us a call at <b>651-254-3325</b> to place an order for
+              delivery.
+            </p>
+            <h3>Parking Passes</h3>
+            <p>
+              Vistors can purchase parking passes for extended hospital stays at the gift shop.
+              We offer a set of five parking passes for $15.00. Each voucher
+              is valued at $3 for parking. Visit the gift shop to buy a set of parking passes for friends and families.
+            </p>
+            
+          </div>
           <div class="location-hours">
             <h3>Location & Hours</h3>
-            <p>640 Jackson Street, St. Paul, MN 55101</p>
+            <p>640 Jackson Street</p>
+            <p>St. Paul, MN 55101</p>
             <p>
               We are located inside Regions Hospital on the second floor above
               the Main Entrance.
             </p>
             <h4>Store Hours:</h4>
-            <p>Monday - Friday: 9:00am - 3:00pm</p>
-            <p>Saturday & Sunday: Closed</p>
+            <p class="hours">Monday - Friday:</p>
+            <p>9:00am - 3:00pm</p>
+            <p class="hours">Saturday & Sunday:</p>
+            <p>Closed</p>
+            <p>*Closed on Holidays</p>
           </div>
         </div>
       </section>
